@@ -1,0 +1,70 @@
+commit 88e330368df1aa67b59e49525765470ccfcf6d37
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Sun Mar 16 07:41:29 2025 +0900
+
+    Avoid pypi test
+
+commit f35f8041d19710350272dd749ad4147a6cb2199d
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Sun Mar 16 07:40:45 2025 +0900
+
+    Compatibility with NegMAS 0.11.2
+
+commit 77c0745107d384e2150f99a62cee50c9af301e97
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Sun Mar 16 07:35:16 2025 +0900
+
+    Requiring negmas 0.11.2
+
+commit 298917ea9e2ab2e22e81d0c46b1d2dfea1be0c3e
+Merge: 65caa25 bc9406e
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Wed Feb 19 20:37:22 2025 +0900
+
+    Merge branch 'main' of github.com:yasserfarouk/anl
+
+commit 65caa25e71d03f2440111ed1199dbf9ce81385e7
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Wed Feb 19 20:35:39 2025 +0900
+
+    Fixing a __call__ bug introduced in the last commit
+
+commit bc9406e86e317ff8adedbfa5e8101b15b002d9d5
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Sat Nov 2 20:23:38 2024 +0900
+
+    Adding ANLNegotiator to support propose/respond
+    
+    Negotiators for SAO have the following interface: __call__() which
+    is the default for SAONegotiator. This is implemented by calling
+    propose() and respond() whenever needed.
+    
+    ANL agents implemented __call__ directly. The ANLNegotiator provides an
+    implementation of propose() and respond() assuming __call__ is called
+    directly.
+
+commit 581270f6ab67c9ffaa339d956a1e28a0faff0dc7
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Sat Nov 2 11:18:02 2024 +0900
+
+    renaming old builtin file
+
+commit 441e2a8e6ab2b2bc85de7cbf83c0f79eae4dbe39
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Thu Apr 18 11:42:41 2024 +0900
+
+    Adding --complete-only/allow-parital to CLI
+    
+    Controls whether partially run tournaments are considered
+
+commit a2e4f024975070edacd24138373a111b3a544692
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Wed Apr 17 10:16:19 2024 +0900
+
+    show debug errors in cli
+
+commit 8a2c7be8064bea2941c6c490183a70f9df16176c
+Author: Yasser Mohammad <yasserfarouk@gmail.com>
+Date:   Tue Apr 16 12:09:23 2024 +0900
+
+    Upgrading GitHub Actions to avoid node 16
