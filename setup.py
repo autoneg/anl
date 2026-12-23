@@ -64,7 +64,7 @@ setup(
         "pytest",
         "hypothesis",
         "prettytable",
-        "negmas>=0.11.2",
+        "negmas>=0.19.1",
         "tqdm",
         "joblib",
         "jupyter",

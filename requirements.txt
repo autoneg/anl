@@ -1,6 +1,6 @@
 click
 prettytable
-negmas>=0.10.13
+negmas>=0.19.1
 tqdm
 jupyter
 gif
